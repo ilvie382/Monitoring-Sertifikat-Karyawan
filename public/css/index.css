@@ -1,0 +1,401 @@
+/*login*/
+/* Reset Default */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Background */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('/images/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    backdrop-filter: blur(10px);
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    width: 800px;
+    height:500px;
+    border-radius: 25px;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Gambar Sebelah Kiri */
+.left-side {
+    flex: 1.2;
+    background: url('/images/bglogin.png') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-side img {
+    width: 65%;
+    height: auto;
+}
+
+/* Form Sebelah Kanan */
+.right-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background-color: #fff;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 350px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 45px;
+    font-size: 1.8rem;
+    color: rgb(0, 0, 0);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    font-size: 1rem;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: grey;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-container button:hover {
+    background-color: #333;
+}
+
+.links {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.links a {
+    color: grey;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+/* Alert Styling */
+.alert-login {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 0.9rem;
+    background-color: #f44336;
+    text-align: center;
+}
+
+/* Responsiveness */
+@media screen and (max-width: 768px) {
+    .login-page {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        padding: 20px;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+        border-radius: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .left-side {
+        display: none; /* Sembunyikan bagian gambar di layar kecil */
+    }
+
+    .right-side {
+        width: 100%;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .form-container {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .form-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .form-group input {
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+
+    .form-container button {
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+}
+
+/* Responsiveness for very small devices */
+@media screen and (max-width: 480px) {
+    .form-container h2 {
+        font-size: 1.3rem;
+    }
+
+    .form-group input {
+        font-size: 0.85rem;
+        padding: 7px;
+    }
+
+    .form-container button {
+        font-size: 0.85rem;
+        padding: 7px;
+    }
+}
+
+/* Navbar */
+
+/* Main Content */
+.main-content {
+    padding: 1.5rem;
+    background-color: #f9fafb;
+    min-height: calc(100vh - 80px); /* Pastikan konten utama tidak tertutup navbar */
+    margin-top: 70px; /* Menghindari konten tertutup navbar */
+}
+
+/* Layout Container */
+.layout-container1 {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    margin: 0; 
+}
+
+
+/* Responsif (Mobile) */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%; 
+        position: relative; 
+        top: 0;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0; 
+        padding: 1rem; 
+    }
+
+    .layout-container1 {
+        flex-direction: column; /* Layout menjadi kolom pada layar kecil */
+    }
+}
+
+/* icon view */
+.icon-center {
+    display: flex;             
+    justify-content: center;   
+    align-items: center;       
+    height: 100%;              
+    text-align: center;        
+}
+
+.pelatihan-container {
+    padding: 20px;
+}
+
+.page-title {
+    font-size: 1.5rem;
+    font-weight: 600 ;
+    margin-bottom: 2rem;
+}
+
+.content-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.pelatihan-column {
+    width: 100%; 
+    margin-right: 2%;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.table th, .table td {
+    padding: 0.75rem;
+    border: 2px solid #cbd5e0;
+    text-align: center;
+}
+
+.table th {
+    background-color: #d3e3ed;
+    font-weight: bold;
+}
+
+.custom-card {
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.card-header {
+    padding: 15px;
+    color: white;
+    font-size: 18px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.badge {
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 50px;
+}
+
+.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+.bg-warning {
+    background-color: #ffc107 !important;
+}
+
+.bg-success {
+    background-color: #28a745 !important;
+}
+
+.alert {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.25rem;
+    margin-bottom: 1rem;
+}
+
+/* Responsive Design untuk ukuran layar kecil */
+@media (max-width: 768px) {
+    .pelatihan-column {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+
+
+/* .carousel-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carousel-slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    margin: 0 5px;
+    border-radius: 50%;
+    background-color: #ddd;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.carousel-indicators button.active {
+    background-color: #333;
+}
+
+.carousel-control-prev, .carousel-control-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.carousel-control-prev {
+    left: 10px;
+}
+
+.carousel-control-next {
+    right: 10px;
+}
+
+.carousel-control-prev:hover, .carousel-control-next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+} */
+
